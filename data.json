@@ -1,14 +1,14 @@
 {
  "kospi": {
-  "price": 5328.41,
-  "chg": 104.47,
-  "chgPct": 2.0,
+  "price": 5260.88,
+  "chg": -67.53,
+  "chgPct": -1.27,
   "ath": 9385.59
  },
  "kosdaq": {
-  "price": 729.53,
-  "chg": 22.26,
-  "chgPct": 3.15,
+  "price": 724.63,
+  "chg": -4.9,
+  "chgPct": -0.67,
   "ath": 1214.0
  },
  "investors": {
@@ -16,14 +16,14 @@
   "inst": 0,
   "retail": 0
  },
- "fearGreed": 82,
+ "fearGreed": 55,
  "sectors": [
   {
    "name": "반도체",
-   "chg1d": 2.14,
-   "chg5d": -1.07,
-   "chg20d": -0.66,
-   "maDev": 2.55,
+   "chg1d": -1.95,
+   "chg5d": -4.92,
+   "chg20d": -7.47,
+   "maDev": 0.76,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -32,13 +32,12 @@
     "한미반도체"
    ],
    "weight": 34,
-   "rsVsKospi": -5.43,
-   "score": 40,
-   "signal": "reduce",
-   "signalFrom": "hold",
-   "signalChangedAgo": 1,
+   "rsVsKospi": -11.06,
+   "score": 30,
+   "signal": "sell",
+   "signalFrom": "reduce",
+   "signalChangedAgo": 0,
    "scoreHistory": [
-    13,
     13,
     21,
     22,
@@ -50,17 +49,13 @@
     68,
     47,
     44,
-    40
+    40,
+    30
    ],
    "stale": false,
-   "d6": -4,
-   "d12": 27,
+   "d6": -21,
+   "d12": 17,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 44,
-     "signal": "reduce"
-    },
     {
      "date": "2026-10-29",
      "score": 36,
@@ -205,18 +200,23 @@
      "date": "2026-12-08",
      "score": 40,
      "signal": "reduce"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 30,
+     "signal": "sell"
     }
    ],
    "holdDays": 1,
-   "prevDaySignal": "hold",
+   "prevDaySignal": "reduce",
    "daySpan": 30
   },
   {
    "name": "금융",
-   "chg1d": 3.1,
-   "chg5d": 4.14,
-   "chg20d": 5.16,
-   "maDev": 3.83,
+   "chg1d": 0.44,
+   "chg5d": 4.91,
+   "chg20d": 4.73,
+   "maDev": 3.88,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -225,13 +225,12 @@
     "하나금융지주"
    ],
    "weight": 14,
-   "rsVsKospi": 0.39,
-   "score": 61,
+   "rsVsKospi": 1.14,
+   "score": 63,
    "signal": "buy",
    "signalFrom": "hold",
-   "signalChangedAgo": 0,
+   "signalChangedAgo": 1,
    "scoreHistory": [
-    50,
     49,
     36,
     37,
@@ -243,17 +242,13 @@
     51,
     49,
     49,
-    61
+    61,
+    63
    ],
    "stale": false,
    "d6": 8,
-   "d12": 11,
+   "d12": 14,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 21,
-     "signal": "sell"
-    },
     {
      "date": "2026-10-29",
      "score": 37,
@@ -398,18 +393,23 @@
      "date": "2026-12-08",
      "score": 61,
      "signal": "buy"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 63,
+     "signal": "buy"
     }
    ],
-   "holdDays": 1,
+   "holdDays": 2,
    "prevDaySignal": "hold",
    "daySpan": 30
   },
   {
    "name": "자동차",
-   "chg1d": 0.77,
-   "chg5d": -0.23,
-   "chg20d": 0.46,
-   "maDev": 2.28,
+   "chg1d": 2.7,
+   "chg5d": 4.07,
+   "chg20d": 3.51,
+   "maDev": 4.65,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -418,13 +418,12 @@
     "현대모비스"
    ],
    "weight": 9,
-   "rsVsKospi": -4.31,
-   "score": 43,
-   "signal": "reduce",
-   "signalFrom": "hold",
-   "signalChangedAgo": 3,
+   "rsVsKospi": -0.08,
+   "score": 60,
+   "signal": "buy",
+   "signalFrom": "reduce",
+   "signalChangedAgo": 0,
    "scoreHistory": [
-    35,
     34,
     57,
     59,
@@ -436,17 +435,13 @@
     40,
     39,
     40,
-    43
+    43,
+    60
    ],
    "stale": false,
-   "d6": -8,
-   "d12": 8,
+   "d6": 18,
+   "d12": 26,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 42,
-     "signal": "reduce"
-    },
     {
      "date": "2026-10-29",
      "score": 50,
@@ -591,18 +586,23 @@
      "date": "2026-12-08",
      "score": 43,
      "signal": "reduce"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 60,
+     "signal": "buy"
     }
    ],
-   "holdDays": 4,
-   "prevDaySignal": "hold",
+   "holdDays": 1,
+   "prevDaySignal": "reduce",
    "daySpan": 30
   },
   {
    "name": "2차전지",
-   "chg1d": 7.99,
-   "chg5d": 3.23,
-   "chg20d": 1.77,
-   "maDev": 6.66,
+   "chg1d": 0.83,
+   "chg5d": 6.19,
+   "chg20d": -0.12,
+   "maDev": 8.06,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -611,13 +611,12 @@
     "LG화학"
    ],
    "weight": 8,
-   "rsVsKospi": -3.0,
-   "score": 54,
+   "rsVsKospi": -3.71,
+   "score": 55,
    "signal": "hold",
    "signalFrom": "reduce",
-   "signalChangedAgo": 0,
+   "signalChangedAgo": 1,
    "scoreHistory": [
-    21,
     21,
     37,
     36,
@@ -629,17 +628,13 @@
     36,
     36,
     37,
-    54
+    54,
+    55
    ],
    "stale": false,
-   "d6": 10,
-   "d12": 33,
+   "d6": 18,
+   "d12": 34,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 53,
-     "signal": "hold"
-    },
     {
      "date": "2026-10-29",
      "score": 55,
@@ -784,18 +779,23 @@
      "date": "2026-12-08",
      "score": 54,
      "signal": "hold"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 55,
+     "signal": "hold"
     }
    ],
-   "holdDays": 1,
+   "holdDays": 2,
    "prevDaySignal": "reduce",
    "daySpan": 30
   },
   {
    "name": "방산",
-   "chg1d": -0.01,
-   "chg5d": -0.53,
-   "chg20d": 14.07,
-   "maDev": 6.87,
+   "chg1d": -1.26,
+   "chg5d": -3.21,
+   "chg20d": 5.99,
+   "maDev": 4.84,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -804,13 +804,12 @@
     "LIG넥스원"
    ],
    "weight": 6,
-   "rsVsKospi": 9.3,
-   "score": 77,
-   "signal": "strongbuy",
-   "signalFrom": "reduce",
-   "signalChangedAgo": 10,
+   "rsVsKospi": 2.4,
+   "score": 60,
+   "signal": "buy",
+   "signalFrom": "strongbuy",
+   "signalChangedAgo": 0,
    "scoreHistory": [
-    41,
     41,
     73,
     72,
@@ -822,17 +821,13 @@
     88,
     86,
     86,
-    77
+    77,
+    60
    ],
    "stale": false,
-   "d6": -4,
-   "d12": 36,
+   "d6": -12,
+   "d12": 19,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 13,
-     "signal": "sell"
-    },
     {
      "date": "2026-10-29",
      "score": 13,
@@ -977,18 +972,23 @@
      "date": "2026-12-08",
      "score": 77,
      "signal": "strongbuy"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 60,
+     "signal": "buy"
     }
    ],
-   "holdDays": 8,
-   "prevDaySignal": "reduce",
+   "holdDays": 1,
+   "prevDaySignal": "strongbuy",
    "daySpan": 30
   },
   {
    "name": "조선",
-   "chg1d": 3.87,
-   "chg5d": 1.6,
-   "chg20d": 0.03,
-   "maDev": 4.62,
+   "chg1d": 0.8,
+   "chg5d": 1.14,
+   "chg20d": 1.02,
+   "maDev": 5.21,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -997,13 +997,12 @@
     "한화오션"
    ],
    "weight": 5,
-   "rsVsKospi": -4.74,
-   "score": 46,
+   "rsVsKospi": -2.57,
+   "score": 51,
    "signal": "hold",
    "signalFrom": "buy",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    14,
     13,
     27,
     28,
@@ -1015,17 +1014,13 @@
     45,
     45,
     46,
-    46
+    46,
+    51
    ],
    "stale": false,
-   "d6": 2,
-   "d12": 32,
+   "d6": 6,
+   "d12": 38,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 13,
-     "signal": "sell"
-    },
     {
      "date": "2026-10-29",
      "score": 13,
@@ -1170,18 +1165,23 @@
      "date": "2026-12-08",
      "score": 46,
      "signal": "hold"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 51,
+     "signal": "hold"
     }
    ],
-   "holdDays": 4,
+   "holdDays": 5,
    "prevDaySignal": "reduce",
    "daySpan": 30
   },
   {
    "name": "바이오",
-   "chg1d": 1.31,
-   "chg5d": 0.08,
-   "chg20d": 0.19,
-   "maDev": 0.13,
+   "chg1d": 1.58,
+   "chg5d": 2.36,
+   "chg20d": 1.96,
+   "maDev": 1.9,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -1190,13 +1190,12 @@
     "유한양행"
    ],
    "weight": 9,
-   "rsVsKospi": -4.58,
-   "score": 41,
-   "signal": "reduce",
-   "signalFrom": "sell",
-   "signalChangedAgo": 2,
+   "rsVsKospi": -1.63,
+   "score": 52,
+   "signal": "hold",
+   "signalFrom": "reduce",
+   "signalChangedAgo": 0,
    "scoreHistory": [
-    67,
     68,
     70,
     69,
@@ -1208,17 +1207,13 @@
     30,
     32,
     33,
-    41
+    41,
+    52
    ],
    "stale": false,
-   "d6": -20,
-   "d12": -26,
+   "d6": 4,
+   "d12": -16,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 60,
-     "signal": "buy"
-    },
     {
      "date": "2026-10-29",
      "score": 60,
@@ -1363,18 +1358,23 @@
      "date": "2026-12-08",
      "score": 41,
      "signal": "reduce"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 52,
+     "signal": "hold"
     }
    ],
-   "holdDays": 2,
-   "prevDaySignal": "sell",
+   "holdDays": 1,
+   "prevDaySignal": "reduce",
    "daySpan": 30
   },
   {
    "name": "AI·소프트웨어",
-   "chg1d": 2.81,
-   "chg5d": 9.8,
-   "chg20d": 0.49,
-   "maDev": 8.1,
+   "chg1d": -0.17,
+   "chg5d": 8.22,
+   "chg20d": 0.14,
+   "maDev": 7.49,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -1383,13 +1383,12 @@
     "삼성SDS"
    ],
    "weight": 8,
-   "rsVsKospi": -4.28,
+   "rsVsKospi": -3.45,
    "score": 57,
    "signal": "hold",
    "signalFrom": "reduce",
-   "signalChangedAgo": 2,
+   "signalChangedAgo": 3,
    "scoreHistory": [
-    44,
     43,
     52,
     53,
@@ -1401,17 +1400,13 @@
     42,
     53,
     55,
+    57,
     57
    ],
    "stale": false,
-   "d6": -6,
-   "d12": 13,
+   "d6": -3,
+   "d12": 14,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 57,
-     "signal": "hold"
-    },
     {
      "date": "2026-10-29",
      "score": 47,
@@ -1556,18 +1551,23 @@
      "date": "2026-12-08",
      "score": 57,
      "signal": "hold"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 57,
+     "signal": "hold"
     }
    ],
-   "holdDays": 2,
+   "holdDays": 3,
    "prevDaySignal": "reduce",
    "daySpan": 30
   },
   {
    "name": "전력·원전",
-   "chg1d": 1.54,
-   "chg5d": 3.89,
-   "chg20d": 6.96,
-   "maDev": 9.86,
+   "chg1d": -0.12,
+   "chg5d": 1.58,
+   "chg20d": 6.05,
+   "maDev": 9.17,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -1576,13 +1576,12 @@
     "LS ELECTRIC"
    ],
    "weight": 4,
-   "rsVsKospi": 2.19,
-   "score": 70,
+   "rsVsKospi": 2.46,
+   "score": 68,
    "signal": "buy",
    "signalFrom": "strongbuy",
-   "signalChangedAgo": 0,
+   "signalChangedAgo": 1,
    "scoreHistory": [
-    14,
     13,
     31,
     31,
@@ -1594,17 +1593,13 @@
     88,
     84,
     85,
-    70
+    70,
+    68
    ],
    "stale": false,
-   "d6": 18,
-   "d12": 56,
+   "d6": 12,
+   "d12": 55,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 21,
-     "signal": "sell"
-    },
     {
      "date": "2026-10-29",
      "score": 15,
@@ -1749,18 +1744,23 @@
      "date": "2026-12-08",
      "score": 70,
      "signal": "buy"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 68,
+     "signal": "buy"
     }
    ],
-   "holdDays": 1,
+   "holdDays": 2,
    "prevDaySignal": "strongbuy",
    "daySpan": 30
   },
   {
    "name": "엔터테인먼트",
-   "chg1d": -2.01,
-   "chg5d": -6.43,
-   "chg20d": 19.19,
-   "maDev": -1.09,
+   "chg1d": 0.51,
+   "chg5d": -7.57,
+   "chg20d": 20.07,
+   "maDev": -1.57,
    "foreignNet": 0,
    "instNet": 0,
    "members": [
@@ -1769,13 +1769,12 @@
     "에스엠"
    ],
    "weight": 3,
-   "rsVsKospi": 14.42,
-   "score": 67,
+   "rsVsKospi": 16.48,
+   "score": 66,
    "signal": "buy",
    "signalFrom": "strongbuy",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    86,
     88,
     88,
     88,
@@ -1787,17 +1786,13 @@
     71,
     66,
     66,
-    67
+    67,
+    66
    ],
    "stale": false,
-   "d6": -21,
-   "d12": -19,
+   "d6": -22,
+   "d12": -22,
    "daily": [
-    {
-     "date": "2026-10-28",
-     "score": 61,
-     "signal": "buy"
-    },
     {
      "date": "2026-10-29",
      "score": 54,
@@ -1942,9 +1937,14 @@
      "date": "2026-12-08",
      "score": 67,
      "signal": "buy"
+    },
+    {
+     "date": "2026-12-09",
+     "score": 66,
+     "signal": "buy"
     }
    ],
-   "holdDays": 3,
+   "holdDays": 4,
    "prevDaySignal": "strongbuy",
    "daySpan": 30
   }
@@ -1952,12 +1952,11 @@
  "globals": [
   {
    "k": "S&P 500",
-   "v": "7,223",
-   "c": -1.02,
+   "v": "7,257",
+   "c": 0.48,
    "hint": "미국 대표지수",
    "live": true,
    "spark": [
-    7237.17,
     7201.09,
     7182.78,
     7297.49,
@@ -1966,17 +1965,17 @@
     7401.26,
     7405.98,
     7297.07,
-    7222.54
+    7222.54,
+    7257.08
    ]
   },
   {
    "k": "나스닥",
-   "v": "23,826",
-   "c": -1.49,
+   "v": "24,026",
+   "c": 0.84,
    "hint": "기술주 중심",
    "live": true,
    "spark": [
-    24089.56,
     23733.54,
     23585.8,
     24129.5,
@@ -1985,17 +1984,17 @@
     24689.01,
     24773.02,
     24186.78,
-    23826.04
+    23826.04,
+    24026.11
    ]
   },
   {
    "k": "SOX 반도체",
-   "v": "8,992",
-   "c": -3.96,
+   "v": "8,934",
+   "c": -0.65,
    "hint": "삼성·SK 선행",
    "live": true,
    "spark": [
-    9588.05,
     8832.5,
     8774.86,
     9186.71,
@@ -2004,17 +2003,17 @@
     9626.8,
     10002.29,
     9362.48,
-    8991.85
+    8991.85,
+    8933.82
    ]
   },
   {
    "k": "원/달러",
    "v": "1,320",
-   "c": 0.31,
+   "c": 0.65,
    "hint": "원↓ 외국인 유리",
    "live": true,
    "spark": [
-    1342.65,
     1342.97,
     1343.53,
     1331.47,
@@ -2023,17 +2022,17 @@
     1325.58,
     1316.39,
     1315.91,
-    1320.03
+    1311.71,
+    1320.26
    ]
   },
   {
    "k": "美10년 금리",
    "v": "5.00%",
-   "c": -0.36,
+   "c": -0.0,
    "hint": "금리↑ 성장주 부담",
    "live": true,
    "spark": [
-    4.92,
     4.9,
     4.85,
     4.94,
@@ -2042,17 +2041,17 @@
     5.08,
     5.08,
     5.02,
+    5.0,
     5.0
    ]
   },
   {
    "k": "VIX 공포지수",
-   "v": "22.3",
-   "c": -4.26,
+   "v": "22.8",
+   "c": 4.31,
    "hint": "낮을수록 안정",
    "live": true,
    "spark": [
-    28.29,
     26.8,
     23.81,
     21.96,
@@ -2061,17 +2060,17 @@
     18.46,
     21.67,
     23.26,
-    22.27
+    21.83,
+    22.77
    ]
   },
   {
    "k": "WTI 유가",
-   "v": "$81.9",
-   "c": 0.39,
+   "v": "$82.7",
+   "c": 0.47,
    "hint": "에너지·조선 영향",
    "live": true,
    "spark": [
-    82.05,
     83.68,
     83.08,
     82.4,
@@ -2080,7 +2079,8 @@
     84.36,
     83.15,
     81.59,
-    81.91
+    82.29,
+    82.68
    ]
   },
   {
@@ -2099,7 +2099,7 @@
    "raw": true
   }
  ],
- "generatedAt": "2026-12-08T18:05:57.717700+09:00",
+ "generatedAt": "2026-12-09T17:40:39.121893+09:00",
  "warnings": [
   "투자자 수급 미수신(0 표시) — 점수의 수급 25%가 중립 처리됨"
  ],
