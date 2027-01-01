@@ -36,9 +36,8 @@
    "score": 25,
    "signal": "sell",
    "signalFrom": "hold",
-   "signalChangedAgo": 6,
+   "signalChangedAgo": 7,
    "scoreHistory": [
-    54,
     58,
     47,
     47,
@@ -50,11 +49,12 @@
     25,
     25,
     25,
+    25,
     25
    ],
    "stale": false,
-   "d6": -6,
-   "d12": -29,
+   "d6": -1,
+   "d12": -33,
    "daily": [
     {
      "date": "2026-11-20",
@@ -229,9 +229,8 @@
    "score": 36,
    "signal": "reduce",
    "signalFrom": "sell",
-   "signalChangedAgo": 14,
+   "signalChangedAgo": 15,
    "scoreHistory": [
-    39,
     39,
     41,
     40,
@@ -243,10 +242,11 @@
     36,
     36,
     36,
+    36,
     36
    ],
    "stale": false,
-   "d6": -4,
+   "d6": -3,
    "d12": -3,
    "daily": [
     {
@@ -422,7 +422,7 @@
    "score": 83,
    "signal": "strongbuy",
    "signalFrom": "buy",
-   "signalChangedAgo": 18,
+   "signalChangedAgo": 19,
    "scoreHistory": [
     88,
     88,
@@ -431,7 +431,7 @@
     88,
     88,
     88,
-    88,
+    83,
     83,
     83,
     83,
@@ -615,9 +615,8 @@
    "score": 83,
    "signal": "strongbuy",
    "signalFrom": "hold",
-   "signalChangedAgo": 4,
+   "signalChangedAgo": 5,
    "scoreHistory": [
-    63,
     64,
     57,
     55,
@@ -629,11 +628,12 @@
     83,
     83,
     83,
+    83,
     83
    ],
    "stale": false,
-   "d6": 29,
-   "d12": 20,
+   "d6": 33,
+   "d12": 19,
    "daily": [
     {
      "date": "2026-11-20",
@@ -808,9 +808,8 @@
    "score": 58,
    "signal": "hold",
    "signalFrom": "strongbuy",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    76,
     77,
     71,
     71,
@@ -822,11 +821,12 @@
     58,
     58,
     58,
+    58,
     58
    ],
    "stale": false,
-   "d6": -12,
-   "d12": -18,
+   "d6": -15,
+   "d12": -19,
    "daily": [
     {
      "date": "2026-11-20",
@@ -1001,9 +1001,8 @@
    "score": 56,
    "signal": "hold",
    "signalFrom": "buy",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    81,
     84,
     80,
     80,
@@ -1015,11 +1014,12 @@
     56,
     56,
     56,
+    56,
     56
    ],
    "stale": false,
-   "d6": -2,
-   "d12": -25,
+   "d6": 3,
+   "d12": -28,
    "daily": [
     {
      "date": "2026-11-20",
@@ -1194,9 +1194,8 @@
    "score": 70,
    "signal": "buy",
    "signalFrom": "hold",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    36,
     38,
     36,
     35,
@@ -1208,11 +1207,12 @@
     70,
     70,
     70,
+    70,
     70
    ],
    "stale": false,
-   "d6": 27,
-   "d12": 34,
+   "d6": 29,
+   "d12": 32,
    "daily": [
     {
      "date": "2026-11-20",
@@ -1387,9 +1387,8 @@
    "score": 73,
    "signal": "strongbuy",
    "signalFrom": "hold",
-   "signalChangedAgo": 16,
+   "signalChangedAgo": 17,
    "scoreHistory": [
-    77,
     76,
     84,
     84,
@@ -1401,11 +1400,12 @@
     73,
     73,
     73,
+    73,
     73
    ],
    "stale": false,
-   "d6": -7,
-   "d12": -4,
+   "d6": -3,
+   "d12": -3,
    "daily": [
     {
      "date": "2026-11-20",
@@ -1580,9 +1580,8 @@
    "score": 70,
    "signal": "buy",
    "signalFrom": "strongbuy",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    86,
     87,
     85,
     85,
@@ -1594,11 +1593,12 @@
     70,
     70,
     70,
+    70,
     70
    ],
    "stale": false,
-   "d6": -11,
-   "d12": -16,
+   "d6": -6,
+   "d12": -17,
    "daily": [
     {
      "date": "2026-11-20",
@@ -1773,9 +1773,8 @@
    "score": 61,
    "signal": "buy",
    "signalFrom": "reduce",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    36,
     37,
     35,
     34,
@@ -1787,11 +1786,12 @@
     61,
     61,
     61,
+    61,
     61
    ],
    "stale": false,
-   "d6": 23,
-   "d12": 25,
+   "d6": 27,
+   "d12": 24,
    "daily": [
     {
      "date": "2026-11-20",
@@ -2080,7 +2080,7 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.87
    ]
   },
   {
@@ -2099,7 +2099,7 @@
    "raw": true
   }
  ],
- "generatedAt": "2027-01-01T13:43:18.132589+09:00",
+ "generatedAt": "2027-01-01T22:13:31.857401+09:00",
  "warnings": [
   "투자자 수급 미수신(0 표시) — 점수의 수급 25%가 중립 처리됨"
  ],
