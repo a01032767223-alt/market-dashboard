@@ -36,9 +36,8 @@
    "score": 25,
    "signal": "sell",
    "signalFrom": "hold",
-   "signalChangedAgo": 5,
+   "signalChangedAgo": 6,
    "scoreHistory": [
-    37,
     54,
     58,
     47,
@@ -50,17 +49,13 @@
     26,
     25,
     25,
+    25,
     25
    ],
    "stale": false,
-   "d6": -22,
-   "d12": -12,
+   "d6": -6,
+   "d12": -29,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 36,
-     "signal": "reduce"
-    },
     {
      "date": "2026-11-20",
      "score": 13,
@@ -205,9 +200,14 @@
      "date": "2026-12-31",
      "score": 25,
      "signal": "sell"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 25,
+     "signal": "sell"
     }
    ],
-   "holdDays": 4,
+   "holdDays": 5,
    "prevDaySignal": "hold",
    "daySpan": 30
   },
@@ -229,9 +229,8 @@
    "score": 36,
    "signal": "reduce",
    "signalFrom": "sell",
-   "signalChangedAgo": 13,
+   "signalChangedAgo": 14,
    "scoreHistory": [
-    34,
     39,
     39,
     41,
@@ -243,17 +242,13 @@
     40,
     36,
     36,
+    36,
     36
    ],
    "stale": false,
    "d6": -4,
-   "d12": 2,
+   "d12": -3,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 63,
-     "signal": "buy"
-    },
     {
      "date": "2026-11-20",
      "score": 62,
@@ -398,9 +393,14 @@
      "date": "2026-12-31",
      "score": 36,
      "signal": "reduce"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 36,
+     "signal": "reduce"
     }
    ],
-   "holdDays": 8,
+   "holdDays": 9,
    "prevDaySignal": "sell",
    "daySpan": 30
   },
@@ -422,7 +422,7 @@
    "score": 83,
    "signal": "strongbuy",
    "signalFrom": "buy",
-   "signalChangedAgo": 17,
+   "signalChangedAgo": 18,
    "scoreHistory": [
     88,
     88,
@@ -432,7 +432,7 @@
     88,
     88,
     88,
-    88,
+    83,
     83,
     83,
     83,
@@ -442,11 +442,6 @@
    "d6": -5,
    "d12": -5,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 37,
-     "signal": "reduce"
-    },
     {
      "date": "2026-11-20",
      "score": 24,
@@ -591,9 +586,14 @@
      "date": "2026-12-31",
      "score": 83,
      "signal": "strongbuy"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 83,
+     "signal": "strongbuy"
     }
    ],
-   "holdDays": 10,
+   "holdDays": 11,
    "prevDaySignal": "buy",
    "daySpan": 30
   },
@@ -615,9 +615,8 @@
    "score": 83,
    "signal": "strongbuy",
    "signalFrom": "hold",
-   "signalChangedAgo": 3,
+   "signalChangedAgo": 4,
    "scoreHistory": [
-    62,
     63,
     64,
     57,
@@ -629,17 +628,13 @@
     75,
     83,
     83,
+    83,
     83
    ],
    "stale": false,
-   "d6": 28,
-   "d12": 21,
+   "d6": 29,
+   "d12": 20,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 13,
-     "signal": "sell"
-    },
     {
      "date": "2026-11-20",
      "score": 13,
@@ -784,9 +779,14 @@
      "date": "2026-12-31",
      "score": 83,
      "signal": "strongbuy"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 83,
+     "signal": "strongbuy"
     }
    ],
-   "holdDays": 3,
+   "holdDays": 4,
    "prevDaySignal": "hold",
    "daySpan": 30
   },
@@ -808,9 +808,8 @@
    "score": 58,
    "signal": "hold",
    "signalFrom": "strongbuy",
-   "signalChangedAgo": 2,
+   "signalChangedAgo": 3,
    "scoreHistory": [
-    76,
     76,
     77,
     71,
@@ -822,17 +821,13 @@
     81,
     58,
     58,
+    58,
     58
    ],
    "stale": false,
-   "d6": -13,
+   "d6": -12,
    "d12": -18,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 23,
-     "signal": "sell"
-    },
     {
      "date": "2026-11-20",
      "score": 17,
@@ -977,9 +972,14 @@
      "date": "2026-12-31",
      "score": 58,
      "signal": "hold"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 58,
+     "signal": "hold"
     }
    ],
-   "holdDays": 2,
+   "holdDays": 3,
    "prevDaySignal": "strongbuy",
    "daySpan": 30
   },
@@ -1001,9 +1001,8 @@
    "score": 56,
    "signal": "hold",
    "signalFrom": "buy",
-   "signalChangedAgo": 2,
+   "signalChangedAgo": 3,
    "scoreHistory": [
-    73,
     81,
     84,
     80,
@@ -1015,17 +1014,13 @@
     66,
     56,
     56,
+    56,
     56
    ],
    "stale": false,
-   "d6": -24,
-   "d12": -17,
+   "d6": -2,
+   "d12": -25,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 21,
-     "signal": "sell"
-    },
     {
      "date": "2026-11-20",
      "score": 13,
@@ -1170,9 +1165,14 @@
      "date": "2026-12-31",
      "score": 56,
      "signal": "hold"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 56,
+     "signal": "hold"
     }
    ],
-   "holdDays": 2,
+   "holdDays": 3,
    "prevDaySignal": "buy",
    "daySpan": 30
   },
@@ -1194,9 +1194,8 @@
    "score": 70,
    "signal": "buy",
    "signalFrom": "hold",
-   "signalChangedAgo": 2,
+   "signalChangedAgo": 3,
    "scoreHistory": [
-    39,
     36,
     38,
     36,
@@ -1208,17 +1207,13 @@
     46,
     70,
     70,
+    70,
     70
    ],
    "stale": false,
-   "d6": 35,
-   "d12": 31,
+   "d6": 27,
+   "d12": 34,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 64,
-     "signal": "buy"
-    },
     {
      "date": "2026-11-20",
      "score": 60,
@@ -1363,9 +1358,14 @@
      "date": "2026-12-31",
      "score": 70,
      "signal": "buy"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 70,
+     "signal": "buy"
     }
    ],
-   "holdDays": 2,
+   "holdDays": 3,
    "prevDaySignal": "hold",
    "daySpan": 30
   },
@@ -1387,9 +1387,8 @@
    "score": 73,
    "signal": "strongbuy",
    "signalFrom": "hold",
-   "signalChangedAgo": 15,
+   "signalChangedAgo": 16,
    "scoreHistory": [
-    76,
     77,
     76,
     84,
@@ -1401,17 +1400,13 @@
     74,
     73,
     73,
+    73,
     73
    ],
    "stale": false,
-   "d6": -11,
-   "d12": -3,
+   "d6": -7,
+   "d12": -4,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 59,
-     "signal": "hold"
-    },
     {
      "date": "2026-11-20",
      "score": 50,
@@ -1556,9 +1551,14 @@
      "date": "2026-12-31",
      "score": 73,
      "signal": "strongbuy"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 73,
+     "signal": "strongbuy"
     }
    ],
-   "holdDays": 9,
+   "holdDays": 10,
    "prevDaySignal": "hold",
    "daySpan": 30
   },
@@ -1580,9 +1580,8 @@
    "score": 70,
    "signal": "buy",
    "signalFrom": "strongbuy",
-   "signalChangedAgo": 2,
+   "signalChangedAgo": 3,
    "scoreHistory": [
-    78,
     86,
     87,
     85,
@@ -1594,17 +1593,13 @@
     81,
     70,
     70,
+    70,
     70
    ],
    "stale": false,
-   "d6": -15,
-   "d12": -8,
+   "d6": -11,
+   "d12": -16,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 13,
-     "signal": "sell"
-    },
     {
      "date": "2026-11-20",
      "score": 13,
@@ -1749,9 +1744,14 @@
      "date": "2026-12-31",
      "score": 70,
      "signal": "buy"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 70,
+     "signal": "buy"
     }
    ],
-   "holdDays": 2,
+   "holdDays": 3,
    "prevDaySignal": "strongbuy",
    "daySpan": 30
   },
@@ -1773,9 +1773,8 @@
    "score": 61,
    "signal": "buy",
    "signalFrom": "reduce",
-   "signalChangedAgo": 2,
+   "signalChangedAgo": 3,
    "scoreHistory": [
-    32,
     36,
     37,
     35,
@@ -1787,17 +1786,13 @@
     36,
     61,
     61,
+    61,
     61
    ],
    "stale": false,
-   "d6": 27,
-   "d12": 29,
+   "d6": 23,
+   "d12": 25,
    "daily": [
-    {
-     "date": "2026-11-19",
-     "score": 88,
-     "signal": "strongbuy"
-    },
     {
      "date": "2026-11-20",
      "score": 88,
@@ -1942,9 +1937,14 @@
      "date": "2026-12-31",
      "score": 61,
      "signal": "buy"
+    },
+    {
+     "date": "2027-01-01",
+     "score": 61,
+     "signal": "buy"
     }
    ],
-   "holdDays": 2,
+   "holdDays": 3,
    "prevDaySignal": "reduce",
    "daySpan": 30
   }
@@ -1952,12 +1952,11 @@
  "globals": [
   {
    "k": "S&P 500",
-   "v": "7,331",
-   "c": -0.84,
+   "v": "7,266",
+   "c": -0.9,
    "hint": "미국 대표지수",
    "live": true,
    "spark": [
-    6974.08,
     7196.6,
     7301.33,
     7349.16,
@@ -1966,17 +1965,17 @@
     7430.93,
     7418.97,
     7393.4,
-    7331.44
+    7331.44,
+    7265.61
    ]
   },
   {
    "k": "나스닥",
-   "v": "24,730",
-   "c": -0.83,
+   "v": "24,493",
+   "c": -0.96,
    "hint": "기술주 중심",
    "live": true,
    "spark": [
-    23448.5,
     24420.18,
     24888.18,
     25017.28,
@@ -1985,17 +1984,17 @@
     25187.15,
     25090.63,
     24936.33,
-    24729.82
+    24729.82,
+    24493.17
    ]
   },
   {
    "k": "SOX 반도체",
-   "v": "9,491",
-   "c": -1.49,
+   "v": "9,340",
+   "c": -1.6,
    "hint": "삼성·SK 선행",
    "live": true,
    "spark": [
-    9369.93,
     10180.03,
     10194.41,
     10125.62,
@@ -2004,17 +2003,17 @@
     9743.25,
     9825.07,
     9634.8,
-    9491.35
+    9491.35,
+    9339.92
    ]
   },
   {
    "k": "원/달러",
-   "v": "1,330",
-   "c": -0.05,
+   "v": "1,327",
+   "c": -0.51,
    "hint": "원↓ 외국인 유리",
    "live": true,
    "spark": [
-    1353.2,
     1338.8,
     1342.4,
     1331.51,
@@ -2023,17 +2022,17 @@
     1333.25,
     1337.14,
     1330.55,
-    1329.88
+    1333.61,
+    1326.8
    ]
   },
   {
    "k": "美10년 금리",
-   "v": "5.06%",
-   "c": -0.16,
+   "v": "5.20%",
+   "c": 2.85,
    "hint": "금리↑ 성장주 부담",
    "live": true,
    "spark": [
-    4.89,
     4.97,
     4.98,
     5.01,
@@ -2042,13 +2041,14 @@
     5.03,
     5.04,
     5.06,
-    5.06
+    5.06,
+    5.2
    ]
   },
   {
    "k": "VIX 공포지수",
-   "v": "17.9",
-   "c": 6.48,
+   "v": "17.7",
+   "c": 5.17,
    "hint": "낮을수록 안정",
    "live": true,
    "spark": [
@@ -2061,13 +2061,13 @@
     15.43,
     15.55,
     16.82,
-    17.91
+    17.69
    ]
   },
   {
    "k": "WTI 유가",
-   "v": "$80.7",
-   "c": 5.67,
+   "v": "$80.6",
+   "c": 5.61,
    "hint": "에너지·조선 영향",
    "live": true,
    "spark": [
@@ -2080,7 +2080,7 @@
     79.89,
     78.93,
     76.36,
-    80.69
+    80.64
    ]
   },
   {
@@ -2099,7 +2099,7 @@
    "raw": true
   }
  ],
- "generatedAt": "2026-12-31T21:35:15.147254+09:00",
+ "generatedAt": "2027-01-01T13:43:18.132589+09:00",
  "warnings": [
   "투자자 수급 미수신(0 표시) — 점수의 수급 25%가 중립 처리됨"
  ],
